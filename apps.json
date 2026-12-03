@@ -85,6 +85,21 @@
       ],
       "sponsored": false,
       "version": "1.0"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/snake-oe-v1.0/snake-oe-v1.0.apk",
+      "category": "Bulmaca",
+      "description": "Bir yılanın ailesine küfür etmiyorum. Yılan Ordu Eridir diyorum. Çaktınız demi.",
+      "featured": false,
+      "icon": "games/snake-oe/icon.png",
+      "id": "snake-oe",
+      "name": "Snake Oe",
+      "screenshots": [
+        "games/snake-oe/ss1.jpg",
+        "games/snake-oe/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.0"
     }
   ]
 }
