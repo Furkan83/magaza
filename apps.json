@@ -20,6 +20,20 @@
         "games/ant-colombus/ss1.jpg"
       ],
       "version": "1.21.10.3"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/fire-v1.2/fire-v1.2.apk",
+      "category": "Simülasyon",
+      "description": "Bu oyunu yüklendikten sonra ateş yakabilirsiniz. Ve bilin bakalım, söndürebilirsiniz de. Harika değil mi.",
+      "featured": false,
+      "icon": "games/fire/icon.png",
+      "id": "fire",
+      "name": "Fire",
+      "screenshots": [
+        "games/fire/ss1.jpg"
+      ],
+      "sponsored": true,
+      "version": "1.2"
     }
   ]
 }
