@@ -100,6 +100,21 @@
       ],
       "sponsored": false,
       "version": "1.0"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/stickman-v1.82.61.2/stickman-v1.82.61.2.apk",
+      "category": "Diğer",
+      "description": "Kardeşiniz öldü ve son vasiyetini yerine getireceksiniz. Bu oyun oynamaya değer.",
+      "featured": false,
+      "icon": "games/stickman/icon.png",
+      "id": "stickman",
+      "name": "Stickman",
+      "screenshots": [
+        "games/stickman/ss1.jpg",
+        "games/stickman/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.82.61.2"
     }
   ]
 }
