@@ -70,6 +70,21 @@
       ],
       "sponsored": false,
       "version": "1.9"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/phisics-v1.0/phisics-v1.0.apk",
+      "category": "Diğer",
+      "description": "Fizik ve Müzik tek oyunda birleşiyor. Oynamanızı ısrarlastediğim gerçek anlamda değerli bir oyundur hu oyun. Bir şans verin. Lise aşkınız gibi kalbinizi kırmaz aksine sizi eğlendirir.",
+      "featured": false,
+      "icon": "games/phisics/icon.png",
+      "id": "phisics",
+      "name": "Phisics",
+      "screenshots": [
+        "games/phisics/ss1.jpg",
+        "games/phisics/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.0"
     }
   ]
 }
