@@ -40,6 +40,21 @@
       ],
       "sponsored": false,
       "version": "1.3.5"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/hohohotube-v1.0/hohohotube-v1.0.apk",
+      "category": "Aksiyon",
+      "description": "Tiktok dan daha iyi. ama ne yazıkki videolar sınırlı. üzgünüm.",
+      "featured": false,
+      "icon": "games/hohohotube/icon.png",
+      "id": "hohohotube",
+      "name": "HoHoHoTube",
+      "screenshots": [
+        "games/hohohotube/ss1.jpg",
+        "games/hohohotube/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.0"
     }
   ]
 }
