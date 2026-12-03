@@ -25,6 +25,21 @@
       ],
       "sponsored": true,
       "version": "1.2"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/tetris-v1.3.5/tetris-v1.3.5.apk",
+      "category": "Bulmaca",
+      "description": "Reklamsız Tetris. gerçek tetristen daha iyi. İnanın bana.",
+      "featured": true,
+      "icon": "games/tetris/icon.png",
+      "id": "tetris",
+      "name": "Tetris",
+      "screenshots": [
+        "games/tetris/ss1.jpg",
+        "games/tetris/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.3.5"
     }
   ]
 }
