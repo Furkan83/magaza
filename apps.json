@@ -115,6 +115,21 @@
       ],
       "sponsored": false,
       "version": "1.82.61.2"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/spiderman-v1.03/spiderman-v1.03.apk",
+      "category": "Yarış",
+      "description": "Uç kanka ne diyim.",
+      "featured": false,
+      "icon": "games/spiderman/icon.png",
+      "id": "spiderman",
+      "name": "Spiderman",
+      "screenshots": [
+        "games/spiderman/ss1.jpg",
+        "games/spiderman/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.03"
     }
   ]
 }
