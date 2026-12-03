@@ -2,15 +2,6 @@
   "announcements": [],
   "apps": [
     {
-      "apk": "",
-      "description": "Bu bir deneme oyunudur.",
-      "icon": "",
-      "id": "ornek",
-      "name": "Örnek Oyun",
-      "screenshots": [],
-      "version": "1.0"
-    },
-    {
       "apk": "https://github.com/Furkan83/magaza/releases/download/ant-colombus-v1.21.10.3/ant-colombus-v1.21.10.3.apk",
       "description": "Holy",
       "icon": "games/ant-colombus/icon.png",
