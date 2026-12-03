@@ -2,13 +2,24 @@
   "announcements": [],
   "apps": [
     {
+      "apk": "",
+      "description": "Bu bir deneme oyunudur.",
+      "icon": "",
       "id": "ornek",
       "name": "Örnek Oyun",
-      "description": "Bu bir deneme oyunudur.",
-      "version": "1.0",
-      "icon": "",
       "screenshots": [],
-      "apk": ""
+      "version": "1.0"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/ant-colombus-v1.3/ant-colombus-v1.3.apk",
+      "description": "Dünyanın en güzel oyunudur aksini iddia edemezsiniz",
+      "icon": "games/ant-colombus/icon.png",
+      "id": "ant-colombus",
+      "name": "Ant Colombus",
+      "screenshots": [
+        "games/ant-colombus/ss1.jpg"
+      ],
+      "version": "1.3"
     }
   ]
 }
