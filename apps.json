@@ -55,6 +55,21 @@
       ],
       "sponsored": false,
       "version": "1.0"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/no-im-not-a-human-v1.9/no-im-not-a-human-v1.9.apk",
+      "category": "Macera",
+      "description": "Çakma olabilir ama gerçeğini aratmıyor.",
+      "featured": false,
+      "icon": "games/no-im-not-a-human/icon.png",
+      "id": "no-im-not-a-human",
+      "name": "No Im Not A Human",
+      "screenshots": [
+        "games/no-im-not-a-human/ss1.jpg",
+        "games/no-im-not-a-human/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.9"
     }
   ]
 }
