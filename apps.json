@@ -132,7 +132,7 @@
       "version": "1.03"
     },
     {
-      "apk": "https://github.com/Furkan83/magaza/releases/download/furkanstore-v1.1/furkanstore-v1.1.apk",
+      "apk": "https://github.com/Furkan83/magaza/releases/download/furkanstore-v1.2/furkanstore-v1.2.apk",
       "category": "Diğer",
       "description": "",
       "featured": false,
@@ -143,7 +143,7 @@
         "games/furkanstore/ss1.jpg"
       ],
       "sponsored": false,
-      "version": "1.1"
+      "version": "1.2"
     }
   ]
 }
