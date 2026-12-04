@@ -159,6 +159,20 @@
       ],
       "sponsored": false,
       "version": "2.0"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/mathematics-v1.9/mathematics-v1.9.apk",
+      "category": "Simülasyon",
+      "description": "Matematiksel birşeyler var indir gör evlat.",
+      "featured": false,
+      "icon": "games/mathematics/icon.png",
+      "id": "mathematics",
+      "name": "Mathematics",
+      "screenshots": [
+        "games/mathematics/ss1.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.9"
     }
   ]
 }
