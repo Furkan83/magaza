@@ -173,6 +173,21 @@
       ],
       "sponsored": false,
       "version": "1.9"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/cats-house-v1.5/cats-house-v1.5.apk",
+      "category": "RPG",
+      "description": "Ne zamandan beri bir kediyi sinirlendirmemek amaç oldu ki.",
+      "featured": false,
+      "icon": "games/cats-house/icon.png",
+      "id": "cats-house",
+      "name": "Cats House",
+      "screenshots": [
+        "games/cats-house/ss1.jpg",
+        "games/cats-house/ss2.jpg"
+      ],
+      "sponsored": false,
+      "version": "1.5"
     }
   ]
 }
