@@ -130,6 +130,20 @@
       ],
       "sponsored": false,
       "version": "1.03"
+    },
+    {
+      "apk": "https://github.com/Furkan83/magaza/releases/download/furkanmusics-v1.1/furkanmusics-v1.1.apk",
+      "category": "Diğer",
+      "description": "Reklamsız müzik dinlemek istiyorsan telefonuna yükle ve sonra bu uygulamada keyfine bak.",
+      "featured": true,
+      "icon": "games/furkanmusics/icon.png",
+      "id": "furkanmusics",
+      "name": "FurkanMusics",
+      "screenshots": [
+        "games/furkanmusics/ss1.jpg"
+      ],
+      "sponsored": true,
+      "version": "1.1"
     }
   ]
 }
